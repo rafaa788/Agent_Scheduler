@@ -58,3 +58,12 @@ File `.env` sudah dikecualikan lewat `.gitignore`.
 - Verifikasi server mencakup kapasitas, material, dan kelengkapan pesanan; tenggat
   diperiksa di aplikasi.
 - Angka biaya (`COST` di `engine.ts`) hanyalah asumsi. Ganti dengan angka pabrik.
+
+
+## Deploy ke GitHub Pages
+
+Project ini sudah dikonfigurasi untuk repository `Agent_Scheduler`. Setelah push ke branch `main`, workflow **Deploy to GitHub Pages** akan menjalankan test, build, lalu menerbitkan folder `dist`.
+
+Pastikan pengaturan repository: **Settings → Pages → Build and deployment → Source → GitHub Actions**. Setelah itu buka tab **Actions** dan tunggu workflow **Deploy to GitHub Pages** berstatus sukses.
+
+URL website: https://rafaa788.github.io/Agent_Scheduler/
